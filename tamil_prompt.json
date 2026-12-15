@@ -1,0 +1,81 @@
+# JSON Image Prompt for Kongunaadu Tradition
+
+
+{
+  "PROJECT": "Kongu Nadu Heritage Collection",
+
+  "THEME": "Traditional Kongu Nadu Customs and Food",
+
+  "FRAMEWORK": "SCALE",
+
+  "SCENE_HEADING": {
+    "heading": "A Taste of Traditional Kongu Nadu",
+    "language": "English",
+    "style": "Short, elegant and culturally meaningful",
+    "placement": "Top of the image",
+    "typography": "Elegant traditional serif font",
+    "text_color": "Warm ivory",
+    "visibility": "Clearly readable",
+    "instruction": "Display the exact English heading without spelling errors"
+  },
+
+  "SCALE": {
+
+    "S_SUBJECT": {
+      "main_subject": "Traditional Kongu Nadu woman",
+      "appearance": "Authentic regional Tamil appearance",
+      "clothing": "Traditional Kongu cotton saree",
+      "accessories": "Traditional jewellery and cultural accessories",
+      "details": "Natural facial expressions and realistic features"
+    },
+
+    "C_COMPOSITION": {
+      "shot_type": "Cinematic wide-angle shot",
+      "camera_angle": "Eye-level",
+      "framing": "Balanced storytelling composition",
+      "depth": "Foreground, middle ground and background",
+      "visual_focus": "Main subject and cultural activities"
+    },
+
+    "A_ACTION": {
+      "primary_action": "Preparing traditional Kongu Nadu food",
+      "secondary_action": "Natural everyday activity",
+      "body_language": "Authentic and realistic movements",
+      "emotion": "Warmth, happiness and cultural pride"
+    },
+
+    "L_LOCATION": {
+      "region": "Kongu Nadu, Tamil Nadu, India",
+      "specific_place": "Traditional Kongu Nadu village",
+      "environment": "Authentic rural Tamil Nadu setting",
+      "background": "Traditional tiled house, courtyard and greenery",
+      "regional_details": "Authentic architecture and surroundings"
+    },
+
+    "E_ESTHETIC": {
+      "visual_style": "Photorealistic cultural documentary photography",
+      "lighting": "Soft natural sunlight",
+      "color_palette": "Earthy brown, turmeric yellow, green and warm red",
+      "textures": "Highly detailed fabrics, food and natural materials",
+      "mood": "Nostalgic, authentic and timeless",
+      "quality": "Ultra-realistic, 4K"
+    }
+  },
+
+  "CULTURAL_ACCURACY": {
+    "region": "Kongu Nadu",
+    "preserve_regional_identity": true,
+    "authentic_food_preparation": true,
+    "authentic_traditional_clothing": true,
+    "avoid_generic_south_indian_stereotypes": true,
+    "avoid_inaccurate_cultural_details": true
+  },
+
+  "OUTPUT": {
+    "aspect_ratio": "9:16",
+    "orientation": "Portrait",
+    "photorealistic": true,
+    "text_in_image": true,
+    "watermark": false
+  }
+}
