@@ -1,0 +1,182 @@
+[
+    {
+        "name": "Tamil Nadu Government",
+        "type": "Government",
+        "details": "The government responsible for implementing the scheme."
+    },
+    {
+        "name": "Agriculture - Farmers Welfare Department",
+        "type": "Department",
+        "details": "The department concerned with the scheme."
+    },
+    {
+        "name": "Training to Farmers",
+        "type": "Scheme",
+        "details": "The title of the scheme aimed at providing training to farmers."
+    },
+    {
+        "name": "Farmers",
+        "type": "Beneficiary",
+        "details": "The primary beneficiaries of the scheme."
+    },
+    {
+        "name": "Maize",
+        "type": "Crop",
+        "details": "The crop associated with the subsidy under the scheme."
+    },
+    {
+        "name": "Coimbatore",
+        "type": "District",
+        "details": "One of the districts where the scheme is applicable."
+    },
+    {
+        "name": "Dindigul",
+        "type": "District",
+        "details": "One of the districts where the scheme is applicable."
+    },
+    {
+        "name": "Erode",
+        "type": "District",
+        "details": "One of the districts where the scheme is applicable."
+    },
+    {
+        "name": "Dharmapuri",
+        "type": "District",
+        "details": "One of the districts where the scheme is applicable."
+    },
+    {
+        "name": "Krishnagiri",
+        "type": "District",
+        "details": "One of the districts where the scheme is applicable."
+    },
+    {
+        "name": "Namakkal",
+        "type": "District",
+        "details": "One of the districts where the scheme is applicable."
+    },
+    {
+        "name": "Perambalur",
+        "type": "District",
+        "details": "One of the districts where the scheme is applicable."
+    },
+    {
+        "name": "Virudhunagar",
+        "type": "District",
+        "details": "One of the districts where the scheme is applicable."
+    },
+    {
+        "name": "Theni",
+        "type": "District",
+        "details": "One of the districts where the scheme is applicable."
+    },
+    {
+        "name": "Villupuram",
+        "type": "District",
+        "details": "One of the districts where the scheme is applicable."
+    },
+    {
+        "name": "Vellore",
+        "type": "District",
+        "details": "One of the districts where the scheme is applicable."
+    },
+    {
+        "name": "Salem",
+        "type": "District",
+        "details": "One of the districts where the scheme is applicable."
+    },
+    {
+        "name": "Pudukkottai",
+        "type": "District",
+        "details": "One of the districts where the scheme is applicable."
+    },
+    {
+        "name": "Madurai",
+        "type": "District",
+        "details": "One of the districts where the scheme is applicable."
+    },
+    {
+        "name": "Sivagangai",
+        "type": "District",
+        "details": "One of the districts where the scheme is applicable."
+    },
+    {
+        "name": "Trichy",
+        "type": "District",
+        "details": "One of the districts where the scheme is applicable."
+    },
+    {
+        "name": "Tirunelveli",
+        "type": "District",
+        "details": "One of the districts where the scheme is applicable."
+    },
+    {
+        "name": "Thoothukudi",
+        "type": "District",
+        "details": "One of the districts where the scheme is applicable."
+    },
+    {
+        "name": "Grants",
+        "type": "Benefit",
+        "details": "The type of benefit provided under the scheme."
+    },
+    {
+        "name": "Rs.300 per farmer for 2 days",
+        "type": "Funding",
+        "details": "The funding pattern for the scheme."
+    },
+    {
+        "name": "Income",
+        "type": "Eligibility",
+        "details": "Eligibility criteria related to income is mentioned but not specified."
+    },
+    {
+        "name": "Age From",
+        "type": "Eligibility",
+        "details": "Eligibility criteria related to age is mentioned but not specified."
+    },
+    {
+        "name": "Age To",
+        "type": "Eligibility",
+        "details": "Eligibility criteria related to age is mentioned but not specified."
+    },
+    {
+        "name": "Community",
+        "type": "Eligibility",
+        "details": "Eligibility criteria related to community is mentioned but not specified."
+    },
+    {
+        "name": "Small/Marginal farmers",
+        "type": "Preference",
+        "details": "Preference will be given to this category of farmers."
+    },
+    {
+        "name": "SC/ST farmers",
+        "type": "Farmer Category",
+        "details": "24% flow to SC/ST farmers will be ensured."
+    },
+    {
+        "name": "Women farmers/women groups",
+        "type": "Farmer Category",
+        "details": "20% flow to women farmers/women groups."
+    },
+    {
+        "name": "Assistant Agricultural officer",
+        "type": "Government Officer",
+        "details": "The officer at the village level to whom applications should be submitted."
+    },
+    {
+        "name": "Agricultural Officer / Deputy Agricultural Officer",
+        "type": "Government Officer",
+        "details": "Officers at the block level to whom applications should be submitted."
+    },
+    {
+        "name": "Assistant Director of Agriculture",
+        "type": "Government Officer",
+        "details": "The officer at the block level to whom applications should be submitted."
+    },
+    {
+        "name": "Joint Director of Agriculture",
+        "type": "Government Officer",
+        "details": "The officer at the district level to whom applications should be submitted."
+    }
+]

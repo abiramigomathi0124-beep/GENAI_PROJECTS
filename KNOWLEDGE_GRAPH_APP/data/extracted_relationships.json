@@ -1,0 +1,176 @@
+[
+    {
+        "source_entity": "Agriculture - Farmers Welfare Department",
+        "relationship": "CONCERNED_WITH",
+        "target_entity": "Training to Farmers",
+        "details": "The Agriculture - Farmers Welfare Department is concerned with the Training to Farmers scheme."
+    },
+    {
+        "source_entity": "Farmers",
+        "relationship": "BENEFICIARY_OF",
+        "target_entity": "Training to Farmers",
+        "details": "Farmers are the beneficiaries of the Training to Farmers scheme."
+    },
+    {
+        "source_entity": "Training to Farmers",
+        "relationship": "APPLICABLE_IN",
+        "target_entity": "Coimbatore",
+        "details": "The scheme is applicable in the district of Coimbatore."
+    },
+    {
+        "source_entity": "Training to Farmers",
+        "relationship": "APPLICABLE_IN",
+        "target_entity": "Dindigul",
+        "details": "The scheme is applicable in the district of Dindigul."
+    },
+    {
+        "source_entity": "Training to Farmers",
+        "relationship": "APPLICABLE_IN",
+        "target_entity": "Erode",
+        "details": "The scheme is applicable in the district of Erode."
+    },
+    {
+        "source_entity": "Training to Farmers",
+        "relationship": "APPLICABLE_IN",
+        "target_entity": "Dharmapuri",
+        "details": "The scheme is applicable in the district of Dharmapuri."
+    },
+    {
+        "source_entity": "Training to Farmers",
+        "relationship": "APPLICABLE_IN",
+        "target_entity": "Krishnagiri",
+        "details": "The scheme is applicable in the district of Krishnagiri."
+    },
+    {
+        "source_entity": "Training to Farmers",
+        "relationship": "APPLICABLE_IN",
+        "target_entity": "Namakkal",
+        "details": "The scheme is applicable in the district of Namakkal."
+    },
+    {
+        "source_entity": "Training to Farmers",
+        "relationship": "APPLICABLE_IN",
+        "target_entity": "Perambalur",
+        "details": "The scheme is applicable in the district of Perambalur."
+    },
+    {
+        "source_entity": "Training to Farmers",
+        "relationship": "APPLICABLE_IN",
+        "target_entity": "Virudhunagar",
+        "details": "The scheme is applicable in the district of Virudhunagar."
+    },
+    {
+        "source_entity": "Training to Farmers",
+        "relationship": "APPLICABLE_IN",
+        "target_entity": "Theni",
+        "details": "The scheme is applicable in the district of Theni."
+    },
+    {
+        "source_entity": "Training to Farmers",
+        "relationship": "APPLICABLE_IN",
+        "target_entity": "Villupuram",
+        "details": "The scheme is applicable in the district of Villupuram."
+    },
+    {
+        "source_entity": "Training to Farmers",
+        "relationship": "APPLICABLE_IN",
+        "target_entity": "Vellore",
+        "details": "The scheme is applicable in the district of Vellore."
+    },
+    {
+        "source_entity": "Training to Farmers",
+        "relationship": "APPLICABLE_IN",
+        "target_entity": "Salem",
+        "details": "The scheme is applicable in the district of Salem."
+    },
+    {
+        "source_entity": "Training to Farmers",
+        "relationship": "APPLICABLE_IN",
+        "target_entity": "Pudukkottai",
+        "details": "The scheme is applicable in the district of Pudukkottai."
+    },
+    {
+        "source_entity": "Training to Farmers",
+        "relationship": "APPLICABLE_IN",
+        "target_entity": "Madurai",
+        "details": "The scheme is applicable in the district of Madurai."
+    },
+    {
+        "source_entity": "Training to Farmers",
+        "relationship": "APPLICABLE_IN",
+        "target_entity": "Sivagangai",
+        "details": "The scheme is applicable in the district of Sivagangai."
+    },
+    {
+        "source_entity": "Training to Farmers",
+        "relationship": "APPLICABLE_IN",
+        "target_entity": "Trichy",
+        "details": "The scheme is applicable in the district of Trichy."
+    },
+    {
+        "source_entity": "Training to Farmers",
+        "relationship": "APPLICABLE_IN",
+        "target_entity": "Tirunelveli",
+        "details": "The scheme is applicable in the district of Tirunelveli."
+    },
+    {
+        "source_entity": "Training to Farmers",
+        "relationship": "APPLICABLE_IN",
+        "target_entity": "Thoothukudi",
+        "details": "The scheme is applicable in the district of Thoothukudi."
+    },
+    {
+        "source_entity": "Training to Farmers",
+        "relationship": "PROVIDES",
+        "target_entity": "Grants",
+        "details": "The scheme provides grants as a type of benefit."
+    },
+    {
+        "source_entity": "Training to Farmers",
+        "relationship": "FUNDED_BY",
+        "target_entity": "Rs.300 per farmer for 2 days",
+        "details": "The funding pattern for the scheme is Rs.300 per farmer for 2 days."
+    },
+    {
+        "source_entity": "Training to Farmers",
+        "relationship": "PREFERENCE_FOR",
+        "target_entity": "Small/Marginal farmers",
+        "details": "Preference will be given to small and marginal farmers."
+    },
+    {
+        "source_entity": "Training to Farmers",
+        "relationship": "ALLOCATES",
+        "target_entity": "SC/ST farmers",
+        "details": "24% flow to SC/ST farmers will be ensured."
+    },
+    {
+        "source_entity": "Training to Farmers",
+        "relationship": "ALLOCATES",
+        "target_entity": "Women farmers/women groups",
+        "details": "20% flow to women farmers/women groups."
+    },
+    {
+        "source_entity": "Training to Farmers",
+        "relationship": "APPLICATION_SUBMITTED_TO",
+        "target_entity": "Assistant Agricultural officer",
+        "details": "Applications are submitted to the Assistant Agricultural officer at the village level."
+    },
+    {
+        "source_entity": "Training to Farmers",
+        "relationship": "APPLICATION_SUBMITTED_TO",
+        "target_entity": "Agricultural Officer / Deputy Agricultural Officer",
+        "details": "Applications are submitted to the Agricultural Officer / Deputy Agricultural Officer at the block level."
+    },
+    {
+        "source_entity": "Training to Farmers",
+        "relationship": "APPLICATION_SUBMITTED_TO",
+        "target_entity": "Assistant Director of Agriculture",
+        "details": "Applications are submitted to the Assistant Director of Agriculture at the block level."
+    },
+    {
+        "source_entity": "Training to Farmers",
+        "relationship": "APPLICATION_SUBMITTED_TO",
+        "target_entity": "Joint Director of Agriculture",
+        "details": "Applications are submitted to the Joint Director of Agriculture at the district level."
+    }
+]

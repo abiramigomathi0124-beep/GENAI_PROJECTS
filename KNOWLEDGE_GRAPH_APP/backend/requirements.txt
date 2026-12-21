@@ -1,0 +1,9 @@
+streamlit
+requests
+fastapi
+uvicorn
+neo4j
+python-dotenv
+pydantic
+langchain
+langchain-openai
