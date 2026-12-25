@@ -1,0 +1,219 @@
+{
+  "name": "Gmail",
+  "nodes": [
+    {
+      "parameters": {
+        "pollTimes": {
+          "item": [
+            {
+              "mode": "everyMinute"
+            }
+          ]
+        },
+        "documentId": {
+          "__rl": true,
+          "value": "1My1izmzEAOIrTW_l-qbf1u694NShxjZKV3eGq5rQRcA",
+          "mode": "list",
+          "cachedResultName": "Student Data",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1My1izmzEAOIrTW_l-qbf1u694NShxjZKV3eGq5rQRcA/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": "gid=0",
+          "mode": "list",
+          "cachedResultName": "Sheet1",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1My1izmzEAOIrTW_l-qbf1u694NShxjZKV3eGq5rQRcA/edit#gid=0"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheetsTrigger",
+      "typeVersion": 1,
+      "position": [
+        -448,
+        -48
+      ],
+      "id": "7418d5e1-ac6e-438a-90ee-f5616dae2197",
+      "name": "Google Sheets Trigger",
+      "credentials": {
+        "googleSheetsTriggerOAuth2Api": {
+          "id": "6IIcmLhF3ERplENI",
+          "name": "Google Sheets Trigger account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 4
+          },
+          "conditions": [
+            {
+              "id": "03f3f8dd-bcd5-42f9-a586-e68b59e08ec3",
+              "leftValue": "={{ $json.STATUS }}",
+              "rightValue": "Completed",
+              "operator": {
+                "type": "string",
+                "operation": "equals"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.4,
+      "position": [
+        -224,
+        -48
+      ],
+      "id": "add0dea5-366c-43fc-a07d-91313d210ca2",
+      "name": "If"
+    },
+    {
+      "parameters": {
+        "jsCode": "\nconst items = $input.all();\n\nconst students = items.map((item, index) => {\n  return `Student ${index + 1}\n\nName: ${item.json.NAME || \"N/A\"}\nCourse: ${item.json.COURSE || \"N/A\"}\nStatus: ${item.json.STATUS || \"N/A\"}`;\n});\n\nreturn [{\n  json: {\n    emailSubject: \"Data Summary from Google Sheet - Completed\",\n    emailBody: `Hi,\n\nHere is the latest data from the sheet.\n\n${students.join(\"\\n\\n--------------------\\n\\n\")}\n\nRegards,\nAutomation Bot`\n  }\n}];\n"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        32,
+        -144
+      ],
+      "id": "6f334533-193b-4d61-8e5c-4166f310e3f8",
+      "name": "Code in JavaScript"
+    },
+    {
+      "parameters": {
+        "jsCode": "\nconst items = $input.all();\n\nconst students = items.map((item, index) => {\n  return `Student ${index + 1}\n\nName: ${item.json.NAME || \"N/A\"}\nCourse: ${item.json.COURSE || \"N/A\"}\nStatus: ${item.json.STATUS || \"N/A\"}`;\n});\n\nreturn [{\n  json: {\n    emailSubject: \"Data Summary from Google Sheet - Pending\",\n    emailBody: `Hi,\n\nHere is the latest data from the sheet.\n\n${students.join(\"\\n\\n--------------------\\n\\n\")}\n\nRegards,\nAutomation Bot`\n  }\n}];\n"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        0,
+        48
+      ],
+      "id": "5d10cc6e-3053-4422-aac0-2730ebf11013",
+      "name": "Code in JavaScript1"
+    },
+    {
+      "parameters": {
+        "sendTo": "abiramigomathi0124@gmail.com",
+        "subject": "={{ $json.emailSubject }}",
+        "emailType": "text",
+        "message": "={{ $json.emailBody }}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.3,
+      "position": [
+        256,
+        -144
+      ],
+      "id": "d61c226c-7acd-401c-b9fa-bf4c79d6da7c",
+      "name": "Send a message",
+      "webhookId": "a00e66cc-b2f6-47ef-842a-773d12149c87",
+      "credentials": {
+        "gmailOAuth2": {
+          "id": "YnGQeL0Lh6WXkP8b",
+          "name": "Gmail account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "sendTo": "abiramigomathi0124@gmail.com",
+        "subject": "={{ $json.emailSubject }}",
+        "emailType": "text",
+        "message": "={{ $json.emailBody }}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.3,
+      "position": [
+        224,
+        48
+      ],
+      "id": "171c2e19-c948-4a45-96fb-0e7de92d3bc2",
+      "name": "Send a message1",
+      "webhookId": "cfed4fe7-32fb-46ef-9488-aea7790dfbdc",
+      "credentials": {
+        "gmailOAuth2": {
+          "id": "YnGQeL0Lh6WXkP8b",
+          "name": "Gmail account"
+        }
+      }
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Google Sheets Trigger": {
+      "main": [
+        [
+          {
+            "node": "If",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "If": {
+      "main": [
+        [
+          {
+            "node": "Code in JavaScript",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Code in JavaScript1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Code in JavaScript": {
+      "main": [
+        [
+          {
+            "node": "Send a message",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Code in JavaScript1": {
+      "main": [
+        [
+          {
+            "node": "Send a message1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": true,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "versionId": "0deb16ab-71ff-42c3-b36a-351a56008128",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "88a6b051c9270e9484ccf81e410ea89f465e102c01b5b4e1dcd9fb7ac8461897"
+  },
+  "nodeGroups": [],
+  "id": "A0ivk7TmA3V73hFr",
+  "tags": []
+}
